@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#252638"/>
+      <stop offset="100%" stop-color="#181926"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#0d0e17" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="0" y="0" width="128" height="128" rx="0" fill="url(#bg)" stroke="#383a54" stroke-width="2"/>
+
+  <!-- Fanned Pantone swatch cards -->
+  <g filter="url(#shadow)">
+    <!-- Cyan swatch (-32 deg) -->
+    <g transform="translate(64 82) rotate(-34)">
+      <rect x="-13" y="-62" width="26" height="62" rx="5" fill="#e6edf3"/>
+      <rect x="-10" y="-59" width="20" height="44" rx="3" fill="#38bdf8"/>
+      <circle cx="0" cy="-7" r="2.2" fill="#64748b"/>
+    </g>
+
+    <!-- Coral/Pink swatch (-17 deg) -->
+    <g transform="translate(64 82) rotate(-17)">
+      <rect x="-13" y="-64" width="26" height="64" rx="5" fill="#e6edf3"/>
+      <rect x="-10" y="-61" width="20" height="46" rx="3" fill="#fb7185"/>
+      <circle cx="0" cy="-7" r="2.2" fill="#64748b"/>
+    </g>
+
+    <!-- Amber/Gold swatch (0 deg) -->
+    <g transform="translate(64 82)">
+      <rect x="-13" y="-66" width="26" height="66" rx="5" fill="#e6edf3"/>
+      <rect x="-10" y="-63" width="20" height="48" rx="3" fill="#fbbf24"/>
+      <circle cx="0" cy="-7" r="2.2" fill="#64748b"/>
+    </g>
+
+    <!-- Violet swatch (+17 deg) -->
+    <g transform="translate(64 82) rotate(17)">
+      <rect x="-13" y="-64" width="26" height="64" rx="5" fill="#e6edf3"/>
+      <rect x="-10" y="-61" width="20" height="46" rx="3" fill="#a78bfa"/>
+      <circle cx="0" cy="-7" r="2.2" fill="#64748b"/>
+    </g>
+
+    <!-- Emerald swatch (+34 deg) -->
+    <g transform="translate(64 82) rotate(34)">
+      <rect x="-13" y="-62" width="26" height="62" rx="5" fill="#e6edf3"/>
+      <rect x="-10" y="-59" width="20" height="44" rx="3" fill="#34d399"/>
+      <circle cx="0" cy="-7" r="2.2" fill="#64748b"/>
+    </g>
+  </g>
+
+  <!-- Isometric Six-Sided Die -->
+  <g filter="url(#shadow)" transform="translate(64 86)">
+    <!-- Top face -->
+    <polygon points="0,-24 22,-12 0,0 -22,-12" fill="#474a6b" stroke="#222436" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Left face -->
+    <polygon points="-22,-12 0,0 0,24 -22,12" fill="#333652" stroke="#222436" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Right face -->
+    <polygon points="0,0 22,-12 22,12 0,24" fill="#26283d" stroke="#222436" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Top pips (3) -->
+    <ellipse cx="-8" cy="-12" rx="2.6" ry="1.6" fill="#f8fafc"/>
+    <ellipse cx="0" cy="-12" rx="2.6" ry="1.6" fill="#f8fafc"/>
+    <ellipse cx="8" cy="-12" rx="2.6" ry="1.6" fill="#f8fafc"/>
+
+    <!-- Left pips (4) -->
+    <circle cx="-15" cy="-3" r="2.1" fill="#e2e8f0"/>
+    <circle cx="-6" cy="2" r="2.1" fill="#e2e8f0"/>
+    <circle cx="-15" cy="9" r="2.1" fill="#e2e8f0"/>
+    <circle cx="-6" cy="14" r="2.1" fill="#e2e8f0"/>
+
+    <!-- Right pips (2) -->
+    <circle cx="7" cy="12" r="2.1" fill="#cbd5e1"/>
+    <circle cx="15" cy="0" r="2.1" fill="#cbd5e1"/>
+  </g>
+</svg>

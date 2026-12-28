@@ -1,0 +1,111 @@
+{
+  "name": "themester",
+  "displayName": "Themester",
+  "description": "Random theme switcher, 👍/👎 rater, and cross-editor theme extension auditor for VS Code, Devin, Antigravity, and Cursor.",
+  "version": "0.1.3",
+  "publisher": "themester",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "themester.rollPicker",
+        "title": "Themester: Choose Random Roll Mode..."
+      },
+      {
+        "command": "themester.rollTriage",
+        "title": "Themester: Random Triage (Any Active Theme)"
+      },
+      {
+        "command": "themester.rollSafe",
+        "title": "Themester: Random Safe (≥1 👍, 0 👎)"
+      },
+      {
+        "command": "themester.rollDark",
+        "title": "Themester: Random Dark Theme"
+      },
+      {
+        "command": "themester.rollLight",
+        "title": "Themester: Random Light Theme"
+      },
+      {
+        "command": "themester.rollHighContrast",
+        "title": "Themester: Random High Contrast Theme"
+      },
+      {
+        "command": "themester.rollNew",
+        "title": "Themester: Random New Theme"
+      },
+      {
+        "command": "themester.rollOld",
+        "title": "Themester: Random Old Theme"
+      },
+      {
+        "command": "themester.rollUnreviewed",
+        "title": "Themester: Random Unreviewed Theme"
+      },
+      {
+        "command": "themester.addPro",
+        "title": "Themester: Add 👍 Note to Current Theme"
+      },
+      {
+        "command": "themester.addCon",
+        "title": "Themester: Add 👎 Note to Current Theme"
+      },
+      {
+        "command": "themester.hideOrUninstall",
+        "title": "Themester: Hide Current Theme / Uninstall Extension"
+      },
+      {
+        "command": "themester.inspectPack",
+        "title": "Themester: Inspect Current Extension Scorecard"
+      },
+      {
+        "command": "themester.overallScorecard",
+        "title": "Themester: Overall Scorecard (All Extensions & Themes)"
+      },
+      {
+        "command": "themester.syncToOtherEditors",
+        "title": "Themester: Install Themester into Sibling Editors"
+      }
+    ],
+    "configuration": {
+      "title": "Themester",
+      "properties": {
+        "themester.showPopupOnSwitch": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show review summary and quick-action banner whenever the active color theme changes."
+        },
+        "themester.syncThemeAcrossEditors": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically write the chosen workbench.colorTheme to VS Code, Devin, Antigravity, and Cursor settings.json."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hippietrail/themester.git"
+  }
+}
